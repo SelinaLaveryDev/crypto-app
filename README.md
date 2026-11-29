@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Crypto Tracker (Next.js)
 
-## Getting Started
+A cryptocurrency tracker built with the Next.js App Router, TypeScript and Tailwind CSS, using live data from the CoinGecko API.
 
-First, run the development server:
+**Status:** in progress. I'm building this through a Next.js course and extending it as I go.
+
+**Tech:** Next.js (App Router) · React · TypeScript · Tailwind CSS · CoinGecko API
+
+## Built so far
+
+- App Router setup with routes for the home page, portfolio page and a dynamic coin page (`/coin/[coinId]`)
+- Dynamic route reads the coin ID from `params`, which is a Promise in newer Next.js, so the page is `async` and awaits it
+
+## What's next
+
+- **Navbar:** coin search with a dropdown, global market data bar, currency selector (USD, GBP, EUR, BTC, ETH) and light/dark theme, saved in local storage
+- **Home page:** price and volume charts for Bitcoin (Chart.js), plus a coin table with sorting, filters in the URL and infinite scroll
+- **Coin page:** coin details, links with copy-to-clipboard, a currency converter and a chart with selectable time ranges
+- **Portfolio:** add coins with purchase amount and date (with form validation), and show gains or losses since purchase
+- State management with Redux Toolkit
+- Deploy to Vercel
+- Mobile layout
+
+## Run it locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Then open http://localhost:3000.
